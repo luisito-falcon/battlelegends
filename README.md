@@ -1,2 +1,5 @@
 # battlelegends
-no lo se
+README.md
+git remote add origin https://github.com/TU_USUARIO/mini-clash-like.git
+git branch -M main
+git push -u origin main
